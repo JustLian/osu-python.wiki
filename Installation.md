@@ -3,7 +3,7 @@
 
 * Download `osu-python-installer-windows-amd64.exe` from latest release
 * Run downloaded file and wait
-* After installation is finished, locate `osu!python.exe` file in `C:\osu-python` folder. You can move it to any folder you want.
+* After installation is finished, locate `osu.python.exe` file in `C:\osu-python` folder. You can move it to any folder you want.
 
 
 # Manual
@@ -18,4 +18,4 @@ python -m venv venv
 cd /osu-python/source
 /osu-python/venv/Scripts/python.exe -m pip install -r requirements.txt
 ```
-* Download `osu!python.exe` file from latest release. Execute it to run osu!python (you can move this file anywhere you want)
+* Download `osu.python.exe` file from latest release. Execute it to run osu!python (you can move this file anywhere you want)
