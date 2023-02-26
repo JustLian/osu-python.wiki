@@ -16,6 +16,7 @@ Currently settings menu is not implemented, but [scheduled](https://github.com/J
     "skin": "skin-name", // for default skin use "default"
     "fps": 60,
     "mouse_buttons": true // true - enable mouse buttons; false - disable mouse buttons
+    "bg_dim": 0.8 // background dim (value from 0 (no dim) to 1 (black background)
 }
 ```
 
